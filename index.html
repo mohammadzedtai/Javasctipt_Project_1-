@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h3>Question-11</h3>
+    <div id="output"></div>
+    <h4>Question-18</h4>
+    <div id="output1"></div>
+    <div id="output2"></div>
+
+
+    <script>
+
+        console.log("|------Question-11------|")
+        let A = 15
+        let B = 3
+        let Result = A * B
+        console.log("Your answer is:", Result)
+        document.getElementById("output").innerHTML = "Your answer is:" + Result;
+        console.log("     ")
+
+
+        console.log("|------Question-18------|")
+        let Marks = 80;
+        if (Marks >= 75) {
+            console.log("You are passed")
+        }
+        else {
+            console.log("You are failed")
+        }
+        document.getElementById("output1").innerHTML = "Result:" + Marks;
+        document.getElementById("output2").innerText =(Marks>=75) ? "You are Passed" : "YOu are Failed";
+        console.log("     ")
+       
+
+    </script>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
